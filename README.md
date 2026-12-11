@@ -1,0 +1,1 @@
+# xm-ff-guild-glory-bot
